@@ -24,9 +24,11 @@ main{max-width:980px;margin:auto;padding:24px 16px 130px}
 .section{margin:24px 0 30px;scroll-margin-top:76px}.section-head{display:flex;align-items:center;gap:12px;margin-bottom:12px}.section-head:after{content:"";height:1px;background:#d8c6aa;flex:1}
 .section h2{font-size:21px;color:var(--wine);margin:0;white-space:nowrap}
 .menu-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
-.item{background:#fff;border:1px solid #eee3d3;border-radius:13px;padding:12px 14px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 3px 12px #5a30280a}
+.item{background:#fff;border:1px solid #eee3d3;border-radius:13px;padding:10px 12px;display:flex;align-items:center;justify-content:space-between;gap:10px;box-shadow:0 3px 12px #5a30280a}
+.item-left{display:flex;align-items:center;gap:10px;min-width:0;flex:1}
+.item-thumb{width:58px;height:58px;border-radius:10px;object-fit:cover;flex-shrink:0;border:1px solid var(--sand);background:#f6ede0}
 .item-info{display:flex;flex-direction:column;gap:2px;min-width:0}
-.item-name{font-size:14px;font-weight:600;line-height:1.45}
+.item-name{font-size:14px;font-weight:600;line-height:1.4}
 .price{white-space:nowrap;color:var(--wine);font-weight:bold;font-size:14px}
 .item-actions{display:flex;align-items:center;gap:8px;flex-shrink:0}
 .add-btn{border:1px solid #d7be94;background:#fbf4e6;color:var(--wine);border-radius:999px;padding:4px 12px;font-size:13px;font-weight:bold;transition:0.2s}
@@ -67,7 +69,7 @@ footer{text-align:center;padding:22px 14px;color:var(--muted);font-size:12px}
 .clear-btn{background:#f3eadc;color:var(--wine);border:none;border-radius:12px;padding:11px 14px;font-size:13px;font-weight:bold}
 .confirm-wa-btn{flex:1;background:var(--green);color:#fff;border:none;border-radius:12px;padding:11px 16px;font-size:14px;font-weight:bold}
 
-@media(max-width:600px){main{padding:20px 12px 120px}.menu-grid{grid-template-columns:1fr;gap:8px}.item{padding:11px 12px}.section h2{font-size:19px}.intro h1{font-size:23px}.tag{font-size:14px}.cart-bar{padding:10px 12px}}
+@media(max-width:600px){main{padding:20px 12px 120px}.menu-grid{grid-template-columns:1fr;gap:8px}.item{padding:10px}.item-thumb{width:52px;height:52px}.section h2{font-size:19px}.intro h1{font-size:23px}.tag{font-size:14px}.cart-bar{padding:10px 12px}}
 @media print{nav,.float,.topbar,.cart-bar,.cart-modal-backdrop,.add-btn,.qty-box{display:none!important}body{background:white}.item{break-inside:avoid;box-shadow:none}.section{break-inside:avoid}}
 </style>
 </head>
@@ -90,11 +92,11 @@ footer{text-align:center;padding:22px 14px;color:var(--muted);font-size:12px}
 <section class="section" id="poultry">
 <div class="section-head"><h2>الدواجن</h2></div>
 <div class="menu-grid">
-<div class="item"><span class="item-name">فرخة مشوية</span><span class="price">٣٥٠ ج</span></div>
-<div class="item"><span class="item-name">فرخة بالبصل المكرمل</span><span class="price">٣٥٠ ج</span></div>
-<div class="item"><span class="item-name">فرخة بلدي محشية رز مسلوقة ومحمرة</span><span class="price">٤٠٠ ج</span></div>
-<div class="item"><span class="item-name">جوز حمام محشي رز</span><span class="price">٤٨٠ ج</span></div>
-<div class="item"><span class="item-name">جوز حمام محشي فريك</span><span class="price">٥٠٠ ج</span></div>
+<div class="item" data-img="images/far5a-mashweya.jpg"><span class="item-name">فرخة مشوية</span><span class="price">٣٥٠ ج</span></div>
+<div class="item" data-img="images/far5a-basal.jpg"><span class="item-name">فرخة بالبصل المكرمل</span><span class="price">٣٥٠ ج</span></div>
+<div class="item" data-img="images/far5a-ma7sheya.jpg"><span class="item-name">فرخة بلدي محشية رز مسلوقة ومحمرة</span><span class="price">٤٠٠ ج</span></div>
+<div class="item" data-img="images/7amam-roz.jpg"><span class="item-name">جوز حمام محشي رز</span><span class="price">٤٨٠ ج</span></div>
+<div class="item" data-img="images/7amam-freek.jpg"><span class="item-name">جوز حمام محشي فريك</span><span class="price">٥٠٠ ج</span></div>
 <div class="item"><span class="item-name">١ كيلو بانية محمر</span><span class="price">٤٠٠ ج</span></div>
 <div class="item"><span class="item-name">١ كيلو شيش طاووق</span><span class="price">٤٢٠ ج</span></div>
 <div class="item"><span class="item-name">جوز حمام كداب</span><span class="price">٢٥٠ ج</span></div>
@@ -117,8 +119,8 @@ footer{text-align:center;padding:22px 14px;color:var(--muted);font-size:12px}
 <section class="section" id="casseroles">
 <div class="section-head"><h2>الطواجن</h2></div>
 <div class="menu-grid">
-<div class="item"><span class="item-name">مكرونة بالبشاميل وسط</span><span class="price">٣٥٠ ج</span></div>
-<div class="item"><span class="item-name">مكرونة بشاميل كبيرة</span><span class="price">٤٥٠ ج</span></div>
+<div class="item" data-img="images/makarona-bechamel.jpg"><span class="item-name">مكرونة بالبشاميل وسط</span><span class="price">٣٥٠ ج</span></div>
+<div class="item" data-img="images/makarona-bechamel.jpg"><span class="item-name">مكرونة بشاميل كبيرة</span><span class="price">٤٥٠ ج</span></div>
 <div class="item"><span class="item-name">كوسة بشاميل وسط</span><span class="price">٣٥٠ ج</span></div>
 <div class="item"><span class="item-name">كوسة بشاميل كبيرة</span><span class="price">٤٥٠ ج</span></div>
 <div class="item"><span class="item-name">طاجن رز معمر</span><span class="price">٣٠٠ ج</span></div>
@@ -142,8 +144,8 @@ footer{text-align:center;padding:22px 14px;color:var(--muted);font-size:12px}
 <section class="section" id="mahshi">
 <div class="section-head"><h2>المحاشي</h2></div>
 <div class="menu-grid">
-<div class="item"><span class="item-name">كيلو محشي ورق عنب</span><span class="price">٢٥٠ ج</span></div>
-<div class="item"><span class="item-name">كيلو محشي كرنب</span><span class="price">٢٠٠ ج</span></div>
+<div class="item" data-img="images/wara9-3enab.jpg"><span class="item-name">كيلو محشي ورق عنب</span><span class="price">٢٥٠ ج</span></div>
+<div class="item" data-img="images/koromb.jpg"><span class="item-name">كيلو محشي كرنب</span><span class="price">٢٠٠ ج</span></div>
 <div class="item"><span class="item-name">كيلو محشي باذنجان</span><span class="price">١٥٠ ج</span></div>
 <div class="item"><span class="item-name">كيلو محشي كوسة</span><span class="price">١٦٠ ج</span></div>
 <div class="item"><span class="item-name">كيلو محشي فلفل</span><span class="price">١٥٠ ج</span></div>
@@ -157,8 +159,8 @@ footer{text-align:center;padding:22px 14px;color:var(--muted);font-size:12px}
 <div class="item"><span class="item-name">رز باللبن فرن</span><span class="price">٤٠ ج</span></div>
 <div class="item"><span class="item-name">كريم كراميل</span><span class="price">٤٠ ج</span></div>
 <div class="item"><span class="item-name">كاسترد جيلي</span><span class="price">٤٠ ج</span></div>
-<div class="item"><span class="item-name">كيلو بسبوسة سادة</span><span class="price">٤٠٠ ج</span></div>
-<div class="item"><span class="item-name">كيلو بسبوسة مكسرات</span><span class="price">٤٥٠ ج</span></div>
+<div class="item" data-img="images/basbousa.jpg"><span class="item-name">كيلو بسبوسة سادة</span><span class="price">٤٠٠ ج</span></div>
+<div class="item" data-img="images/basbousa-nuts.jpg"><span class="item-name">كيلو بسبوسة مكسرات</span><span class="price">٤٥٠ ج</span></div>
 <div class="item"><span class="item-name">كيلو كنافة</span><span class="price">٤٥٠ ج</span></div>
 <div class="item"><span class="item-name">كيلو جلاش</span><span class="price">٤٥٠ ج</span></div>
 </div></section>
@@ -231,17 +233,32 @@ footer{text-align:center;padding:22px 14px;color:var(--muted);font-size:12px}
   const items = Array.from(document.querySelectorAll(".menu-grid .item")).map((el, idx) => {
     const nameEl = el.querySelector(".item-name");
     const priceEl = el.querySelector(".price");
+    const imgSrc = (el.dataset.img || "").trim();
     const id = "item-" + idx;
     const name = nameEl ? nameEl.textContent.trim() : "صنف";
     const price = priceEl ? parseArabicPrice(priceEl.textContent) : 0;
 
-    if(nameEl){
-      const wrapper = document.createElement("div");
-      wrapper.className = "item-info";
-      nameEl.parentNode.insertBefore(wrapper, nameEl);
-      wrapper.appendChild(nameEl);
-      if(priceEl) wrapper.appendChild(priceEl);
+    const leftBox = document.createElement("div");
+    leftBox.className = "item-left";
+
+    if(imgSrc){
+      const img = document.createElement("img");
+      img.className = "item-thumb";
+      img.src = imgSrc;
+      img.alt = name;
+      img.loading = "lazy";
+      img.onerror = function(){ this.style.display = "none"; };
+      leftBox.appendChild(img);
     }
+
+    const infoBox = document.createElement("div");
+    infoBox.className = "item-info";
+    if(nameEl) infoBox.appendChild(nameEl);
+    if(priceEl) infoBox.appendChild(priceEl);
+    leftBox.appendChild(infoBox);
+
+    el.innerHTML = "";
+    el.appendChild(leftBox);
 
     const actions = document.createElement("div");
     actions.className = "item-actions";
